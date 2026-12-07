@@ -544,6 +544,66 @@
     "name": "Liam Gilligan",
     "bio": "BIP contributor."
   },
+  "gh:duncan0k": {
+    "githubLogin": "duncan0k",
+    "name": "duncan0k",
+    "bio": "BIP contributor."
+  },
+  "gh:BEULAHEVANJALIN": {
+    "githubLogin": "BEULAHEVANJALIN",
+    "name": "BEULAHEVANJALIN",
+    "bio": "BIP contributor."
+  },
+  "gh:gophersg": {
+    "githubLogin": "gophersg",
+    "name": "gophersg",
+    "bio": "BIP contributor."
+  },
+  "gh:unixglo": {
+    "githubLogin": "unixglo",
+    "name": "unixglo",
+    "bio": "BIP contributor."
+  },
+  "gh:rustaceanrob": {
+    "githubLogin": "rustaceanrob",
+    "name": "rustaceanrob",
+    "bio": "BIP contributor."
+  },
+  "gh:siv2r": {
+    "githubLogin": "siv2r",
+    "name": "siv2r",
+    "bio": "BIP contributor."
+  },
+  "gh:DanGould": {
+    "githubLogin": "DanGould",
+    "name": "DanGould",
+    "bio": "BIP contributor."
+  },
+  "gh:holmeschina": {
+    "githubLogin": "holmeschina",
+    "name": "holmeschina",
+    "bio": "BIP contributor."
+  },
+  "gh:craigraw": {
+    "githubLogin": "craigraw",
+    "name": "craigraw",
+    "bio": "BIP contributor."
+  },
+  "gh:fametrano": {
+    "githubLogin": "fametrano",
+    "name": "fametrano",
+    "bio": "BIP contributor."
+  },
+  "gh:coder-otracosa-app": {
+    "githubLogin": "coder-otracosa-app",
+    "name": "coder-otracosa-app",
+    "bio": "BIP contributor."
+  },
+  "gh:zhiran233": {
+    "githubLogin": "zhiran233",
+    "name": "zhiran233",
+    "bio": "BIP contributor."
+  },
   "gh:JeremyRubin": {
     "githubLogin": "JeremyRubin",
     "name": "JeremyRubin",
@@ -552,11 +612,6 @@
   "gh:BenWestgate": {
     "githubLogin": "BenWestgate",
     "name": "BenWestgate",
-    "bio": "BIP contributor."
-  },
-  "gh:coder-otracosa-app": {
-    "githubLogin": "coder-otracosa-app",
-    "name": "coder-otracosa-app",
     "bio": "BIP contributor."
   },
   "gh:3rdIteration": {
@@ -584,11 +639,6 @@
     "name": "kjm0013",
     "bio": "BIP contributor."
   },
-  "gh:duncan0k": {
-    "githubLogin": "duncan0k",
-    "name": "duncan0k",
-    "bio": "BIP contributor."
-  },
   "gh:guggero": {
     "githubLogin": "guggero",
     "name": "guggero",
@@ -597,11 +647,6 @@
   "gh:pythcoiner": {
     "githubLogin": "pythcoiner",
     "name": "pythcoiner",
-    "bio": "BIP contributor."
-  },
-  "gh:siv2r": {
-    "githubLogin": "siv2r",
-    "name": "siv2r",
     "bio": "BIP contributor."
   },
   "gh:wijehyeon": {
@@ -617,21 +662,6 @@
   "gh:macgyver13": {
     "githubLogin": "macgyver13",
     "name": "macgyver13",
-    "bio": "BIP contributor."
-  },
-  "gh:craigraw": {
-    "githubLogin": "craigraw",
-    "name": "craigraw",
-    "bio": "BIP contributor."
-  },
-  "gh:rustaceanrob": {
-    "githubLogin": "rustaceanrob",
-    "name": "rustaceanrob",
-    "bio": "BIP contributor."
-  },
-  "gh:BEULAHEVANJALIN": {
-    "githubLogin": "BEULAHEVANJALIN",
-    "name": "BEULAHEVANJALIN",
     "bio": "BIP contributor."
   },
   "gh:MrHash": {
@@ -674,11 +704,6 @@
     "name": "fjahr",
     "bio": "BIP contributor."
   },
-  "gh:unixglo": {
-    "githubLogin": "unixglo",
-    "name": "unixglo",
-    "bio": "BIP contributor."
-  },
   "gh:mllwchrry": {
     "githubLogin": "mllwchrry",
     "name": "mllwchrry",
@@ -689,19 +714,9 @@
     "name": "myetcd",
     "bio": "BIP contributor."
   },
-  "gh:fametrano": {
-    "githubLogin": "fametrano",
-    "name": "fametrano",
-    "bio": "BIP contributor."
-  },
   "gh:Roasbeef": {
     "githubLogin": "Roasbeef",
     "name": "Roasbeef",
-    "bio": "BIP contributor."
-  },
-  "gh:gophersg": {
-    "githubLogin": "gophersg",
-    "name": "gophersg",
     "bio": "BIP contributor."
   },
   "gh:jonatack": {
@@ -1102,11 +1117,6 @@
   "gh:MozirDmitriy": {
     "githubLogin": "MozirDmitriy",
     "name": "MozirDmitriy",
-    "bio": "BIP contributor."
-  },
-  "gh:DanGould": {
-    "githubLogin": "DanGould",
-    "name": "DanGould",
     "bio": "BIP contributor."
   },
   "gh:Shitnobi": {
@@ -3652,11 +3662,6 @@
   "gh:RhettCreighton": {
     "githubLogin": "RhettCreighton",
     "name": "RhettCreighton",
-    "bio": "BIP reviewer."
-  },
-  "gh:shocknet-justin": {
-    "githubLogin": "shocknet-justin",
-    "name": "shocknet-justin",
     "bio": "BIP reviewer."
   }
 }
