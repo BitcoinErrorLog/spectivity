@@ -30,37 +30,5 @@
     "label": "nack",
     "createdAt": 1779345044000,
     "githubUser": "Sjors"
-  },
-  {
-    "id": "rev-pr1895-4270432365",
-    "specId": "pr-1895",
-    "reviewerPubky": "pk:gh-RhettCreighton",
-    "label": "nack",
-    "createdAt": 1776451011000,
-    "githubUser": "RhettCreighton"
-  },
-  {
-    "id": "rev-pr2251-5273728813",
-    "specId": "pr-2251",
-    "reviewerPubky": "pk:gh-achow101",
-    "label": "concept-ack",
-    "createdAt": 1786575331000,
-    "githubUser": "achow101"
-  },
-  {
-    "id": "rev-pr1951-3254653055",
-    "specId": "pr-1951",
-    "reviewerPubky": "pk:gh-shocknet-justin",
-    "label": "concept-ack",
-    "createdAt": 1757005778000,
-    "githubUser": "shocknet-justin"
-  },
-  {
-    "id": "rev-pr1951-3257282280",
-    "specId": "pr-1951",
-    "reviewerPubky": "pk:gh-Sjors",
-    "label": "concept-ack",
-    "createdAt": 1757055546000,
-    "githubUser": "Sjors"
   }
 ]
