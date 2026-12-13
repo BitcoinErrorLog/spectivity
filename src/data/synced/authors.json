@@ -549,9 +549,19 @@
     "name": "Liam Gilligan",
     "bio": "BIP contributor."
   },
-  "gh:conduition": {
-    "githubLogin": "conduition",
-    "name": "conduition",
+  "gh:BenWestgate": {
+    "githubLogin": "BenWestgate",
+    "name": "BenWestgate",
+    "bio": "BIP contributor."
+  },
+  "gh:dmonakhov": {
+    "githubLogin": "dmonakhov",
+    "name": "dmonakhov",
+    "bio": "BIP contributor."
+  },
+  "gh:OrfeasLitos": {
+    "githubLogin": "OrfeasLitos",
+    "name": "OrfeasLitos",
     "bio": "BIP contributor."
   },
   "gh:shocknet-justin": {
@@ -559,9 +569,14 @@
     "name": "shocknet-justin",
     "bio": "BIP contributor."
   },
-  "gh:bruce-104": {
-    "githubLogin": "bruce-104",
-    "name": "bruce-104",
+  "gh:quantova-inc": {
+    "githubLogin": "quantova-inc",
+    "name": "quantova-inc",
+    "bio": "BIP contributor."
+  },
+  "gh:EthanHeilman": {
+    "githubLogin": "EthanHeilman",
+    "name": "EthanHeilman",
     "bio": "BIP contributor."
   },
   "gh:devdavidejesus": {
@@ -569,14 +584,24 @@
     "name": "devdavidejesus",
     "bio": "BIP contributor."
   },
+  "gh:conduition": {
+    "githubLogin": "conduition",
+    "name": "conduition",
+    "bio": "BIP contributor."
+  },
+  "gh:gcidiff": {
+    "githubLogin": "gcidiff",
+    "name": "gcidiff",
+    "bio": "BIP contributor."
+  },
+  "gh:bruce-104": {
+    "githubLogin": "bruce-104",
+    "name": "bruce-104",
+    "bio": "BIP contributor."
+  },
   "gh:zhiran233": {
     "githubLogin": "zhiran233",
     "name": "zhiran233",
-    "bio": "BIP contributor."
-  },
-  "gh:quantova-inc": {
-    "githubLogin": "quantova-inc",
-    "name": "quantova-inc",
     "bio": "BIP contributor."
   },
   "gh:Rovart": {
@@ -624,11 +649,6 @@
     "name": "ginavalent",
     "bio": "BIP contributor."
   },
-  "gh:OrfeasLitos": {
-    "githubLogin": "OrfeasLitos",
-    "name": "OrfeasLitos",
-    "bio": "BIP contributor."
-  },
   "gh:unixglo": {
     "githubLogin": "unixglo",
     "name": "unixglo",
@@ -667,11 +687,6 @@
   "gh:craigraw": {
     "githubLogin": "craigraw",
     "name": "craigraw",
-    "bio": "BIP contributor."
-  },
-  "gh:EthanHeilman": {
-    "githubLogin": "EthanHeilman",
-    "name": "EthanHeilman",
     "bio": "BIP contributor."
   },
   "gh:ElChefZ": {
@@ -714,19 +729,9 @@
     "name": "rustaceanrob",
     "bio": "BIP contributor."
   },
-  "gh:BenWestgate": {
-    "githubLogin": "BenWestgate",
-    "name": "BenWestgate",
-    "bio": "BIP contributor."
-  },
   "gh:3rdIteration": {
     "githubLogin": "3rdIteration",
     "name": "3rdIteration",
-    "bio": "BIP contributor."
-  },
-  "gh:dmonakhov": {
-    "githubLogin": "dmonakhov",
-    "name": "dmonakhov",
     "bio": "BIP contributor."
   },
   "gh:Alessio903": {
@@ -3702,26 +3707,6 @@
   "gh:RhettCreighton": {
     "githubLogin": "RhettCreighton",
     "name": "RhettCreighton",
-    "bio": "BIP reviewer."
-  },
-  "gh:caesrcd": {
-    "githubLogin": "caesrcd",
-    "name": "caesrcd",
-    "bio": "BIP reviewer."
-  },
-  "gh:Sosthene00": {
-    "githubLogin": "Sosthene00",
-    "name": "Sosthene00",
-    "bio": "BIP reviewer."
-  },
-  "gh:gmaxwell": {
-    "githubLogin": "gmaxwell",
-    "name": "gmaxwell",
-    "bio": "BIP reviewer."
-  },
-  "gh:aaronisme": {
-    "githubLogin": "aaronisme",
-    "name": "aaronisme",
     "bio": "BIP reviewer."
   }
 }
