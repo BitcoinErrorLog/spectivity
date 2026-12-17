@@ -549,29 +549,19 @@
     "name": "Liam Gilligan",
     "bio": "BIP contributor."
   },
-  "gh:conduition": {
-    "githubLogin": "conduition",
-    "name": "conduition",
-    "bio": "BIP contributor."
-  },
-  "gh:siv2r": {
-    "githubLogin": "siv2r",
-    "name": "siv2r",
-    "bio": "BIP contributor."
-  },
-  "gh:BenWestgate": {
-    "githubLogin": "BenWestgate",
-    "name": "BenWestgate",
-    "bio": "BIP contributor."
-  },
   "gh:craigraw": {
     "githubLogin": "craigraw",
     "name": "craigraw",
     "bio": "BIP contributor."
   },
-  "gh:bruce-104": {
-    "githubLogin": "bruce-104",
-    "name": "bruce-104",
+  "gh:conduition": {
+    "githubLogin": "conduition",
+    "name": "conduition",
+    "bio": "BIP contributor."
+  },
+  "gh:devdavidejesus": {
+    "githubLogin": "devdavidejesus",
+    "name": "devdavidejesus",
     "bio": "BIP contributor."
   },
   "gh:fboiero": {
@@ -579,9 +569,14 @@
     "name": "fboiero",
     "bio": "BIP contributor."
   },
-  "gh:devdavidejesus": {
-    "githubLogin": "devdavidejesus",
-    "name": "devdavidejesus",
+  "gh:BenWestgate": {
+    "githubLogin": "BenWestgate",
+    "name": "BenWestgate",
+    "bio": "BIP contributor."
+  },
+  "gh:bruce-104": {
+    "githubLogin": "bruce-104",
+    "name": "bruce-104",
     "bio": "BIP contributor."
   },
   "gh:guabanpi": {
@@ -627,11 +622,6 @@
   "gh:zhiran233": {
     "githubLogin": "zhiran233",
     "name": "zhiran233",
-    "bio": "BIP contributor."
-  },
-  "gh:Rovart": {
-    "githubLogin": "Rovart",
-    "name": "Rovart",
     "bio": "BIP contributor."
   },
   "gh:kjm0013": {
@@ -832,6 +822,21 @@
   "gh:SatsAndSports": {
     "githubLogin": "SatsAndSports",
     "name": "SatsAndSports",
+    "bio": "BIP contributor."
+  },
+  "gh:Rovart": {
+    "githubLogin": "Rovart",
+    "name": "Rovart",
+    "bio": "BIP contributor."
+  },
+  "gh:siv2r": {
+    "githubLogin": "siv2r",
+    "name": "siv2r",
+    "bio": "BIP contributor."
+  },
+  "gh:btcbooks": {
+    "githubLogin": "btcbooks",
+    "name": "btcbooks",
     "bio": "BIP contributor."
   },
   "gh:SCDO-MEL": {

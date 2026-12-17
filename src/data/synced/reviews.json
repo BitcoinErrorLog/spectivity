@@ -46,5 +46,13 @@
     "label": "nack",
     "createdAt": 1776451011000,
     "githubUser": "RhettCreighton"
+  },
+  {
+    "id": "rev-pr2251-5273728813",
+    "specId": "pr-2251",
+    "reviewerPubky": "pk:gh-achow101",
+    "label": "concept-ack",
+    "createdAt": 1786575331000,
+    "githubUser": "achow101"
   }
 ]
