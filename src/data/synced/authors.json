@@ -549,9 +549,24 @@
     "name": "Liam Gilligan",
     "bio": "BIP contributor."
   },
-  "gh:craigraw": {
-    "githubLogin": "craigraw",
-    "name": "craigraw",
+  "gh:devdavidejesus": {
+    "githubLogin": "devdavidejesus",
+    "name": "devdavidejesus",
+    "bio": "BIP contributor."
+  },
+  "gh:CryptographyBloke": {
+    "githubLogin": "CryptographyBloke",
+    "name": "CryptographyBloke",
+    "bio": "BIP contributor."
+  },
+  "gh:aaron-recompile": {
+    "githubLogin": "aaron-recompile",
+    "name": "aaron-recompile",
+    "bio": "BIP contributor."
+  },
+  "gh:nervana21": {
+    "githubLogin": "nervana21",
+    "name": "nervana21",
     "bio": "BIP contributor."
   },
   "gh:conduition": {
@@ -559,9 +574,14 @@
     "name": "conduition",
     "bio": "BIP contributor."
   },
-  "gh:devdavidejesus": {
-    "githubLogin": "devdavidejesus",
-    "name": "devdavidejesus",
+  "gh:macgyver13": {
+    "githubLogin": "macgyver13",
+    "name": "macgyver13",
+    "bio": "BIP contributor."
+  },
+  "gh:craigraw": {
+    "githubLogin": "craigraw",
+    "name": "craigraw",
     "bio": "BIP contributor."
   },
   "gh:fboiero": {
@@ -599,11 +619,6 @@
     "name": "Alessio903",
     "bio": "BIP contributor."
   },
-  "gh:aaron-recompile": {
-    "githubLogin": "aaron-recompile",
-    "name": "aaron-recompile",
-    "bio": "BIP contributor."
-  },
   "gh:polespinasa": {
     "githubLogin": "polespinasa",
     "name": "polespinasa",
@@ -632,21 +647,6 @@
   "gh:wijehyeon": {
     "githubLogin": "wijehyeon",
     "name": "wijehyeon",
-    "bio": "BIP contributor."
-  },
-  "gh:CryptographyBloke": {
-    "githubLogin": "CryptographyBloke",
-    "name": "CryptographyBloke",
-    "bio": "BIP contributor."
-  },
-  "gh:macgyver13": {
-    "githubLogin": "macgyver13",
-    "name": "macgyver13",
-    "bio": "BIP contributor."
-  },
-  "gh:holmeschina": {
-    "githubLogin": "holmeschina",
-    "name": "holmeschina",
     "bio": "BIP contributor."
   },
   "gh:fmtappendf": {
@@ -709,21 +709,6 @@
     "name": "BEULAHEVANJALIN",
     "bio": "BIP contributor."
   },
-  "gh:fametrano": {
-    "githubLogin": "fametrano",
-    "name": "fametrano",
-    "bio": "BIP contributor."
-  },
-  "gh:myetcd": {
-    "githubLogin": "myetcd",
-    "name": "myetcd",
-    "bio": "BIP contributor."
-  },
-  "gh:gophersg": {
-    "githubLogin": "gophersg",
-    "name": "gophersg",
-    "bio": "BIP contributor."
-  },
   "gh:rustaceanrob": {
     "githubLogin": "rustaceanrob",
     "name": "rustaceanrob",
@@ -769,6 +754,11 @@
     "name": "mllwchrry",
     "bio": "BIP contributor."
   },
+  "gh:fametrano": {
+    "githubLogin": "fametrano",
+    "name": "fametrano",
+    "bio": "BIP contributor."
+  },
   "gh:Roasbeef": {
     "githubLogin": "Roasbeef",
     "name": "Roasbeef",
@@ -777,11 +767,6 @@
   "gh:jonatack": {
     "githubLogin": "jonatack",
     "name": "jonatack",
-    "bio": "BIP contributor."
-  },
-  "gh:nervana21": {
-    "githubLogin": "nervana21",
-    "name": "nervana21",
     "bio": "BIP contributor."
   },
   "gh:edilmedeiros": {
@@ -824,19 +809,39 @@
     "name": "SatsAndSports",
     "bio": "BIP contributor."
   },
+  "gh:btcbooks": {
+    "githubLogin": "btcbooks",
+    "name": "btcbooks",
+    "bio": "BIP contributor."
+  },
   "gh:Rovart": {
     "githubLogin": "Rovart",
     "name": "Rovart",
     "bio": "BIP contributor."
   },
+  "gh:myetcd": {
+    "githubLogin": "myetcd",
+    "name": "myetcd",
+    "bio": "BIP contributor."
+  },
+  "gh:gophersg": {
+    "githubLogin": "gophersg",
+    "name": "gophersg",
+    "bio": "BIP contributor."
+  },
+  "gh:holmeschina": {
+    "githubLogin": "holmeschina",
+    "name": "holmeschina",
+    "bio": "BIP contributor."
+  },
+  "gh:sipa": {
+    "githubLogin": "sipa",
+    "name": "sipa",
+    "bio": "BIP contributor."
+  },
   "gh:siv2r": {
     "githubLogin": "siv2r",
     "name": "siv2r",
-    "bio": "BIP contributor."
-  },
-  "gh:btcbooks": {
-    "githubLogin": "btcbooks",
-    "name": "btcbooks",
     "bio": "BIP contributor."
   },
   "gh:SCDO-MEL": {
@@ -1102,11 +1107,6 @@
   "gh:corepool": {
     "githubLogin": "corepool",
     "name": "corepool",
-    "bio": "BIP contributor."
-  },
-  "gh:sipa": {
-    "githubLogin": "sipa",
-    "name": "sipa",
     "bio": "BIP contributor."
   },
   "gh:questfever": {
