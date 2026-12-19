@@ -549,24 +549,14 @@
     "name": "Liam Gilligan",
     "bio": "BIP contributor."
   },
-  "gh:devdavidejesus": {
-    "githubLogin": "devdavidejesus",
-    "name": "devdavidejesus",
-    "bio": "BIP contributor."
-  },
-  "gh:CryptographyBloke": {
-    "githubLogin": "CryptographyBloke",
-    "name": "CryptographyBloke",
-    "bio": "BIP contributor."
-  },
   "gh:aaron-recompile": {
     "githubLogin": "aaron-recompile",
     "name": "aaron-recompile",
     "bio": "BIP contributor."
   },
-  "gh:nervana21": {
-    "githubLogin": "nervana21",
-    "name": "nervana21",
+  "gh:duncan0k": {
+    "githubLogin": "duncan0k",
+    "name": "duncan0k",
     "bio": "BIP contributor."
   },
   "gh:conduition": {
@@ -574,19 +564,29 @@
     "name": "conduition",
     "bio": "BIP contributor."
   },
-  "gh:macgyver13": {
-    "githubLogin": "macgyver13",
-    "name": "macgyver13",
+  "gh:fboiero": {
+    "githubLogin": "fboiero",
+    "name": "fboiero",
+    "bio": "BIP contributor."
+  },
+  "gh:guabanpi": {
+    "githubLogin": "guabanpi",
+    "name": "guabanpi",
+    "bio": "BIP contributor."
+  },
+  "gh:CryptographyBloke": {
+    "githubLogin": "CryptographyBloke",
+    "name": "CryptographyBloke",
+    "bio": "BIP contributor."
+  },
+  "gh:nervana21": {
+    "githubLogin": "nervana21",
+    "name": "nervana21",
     "bio": "BIP contributor."
   },
   "gh:craigraw": {
     "githubLogin": "craigraw",
     "name": "craigraw",
-    "bio": "BIP contributor."
-  },
-  "gh:fboiero": {
-    "githubLogin": "fboiero",
-    "name": "fboiero",
     "bio": "BIP contributor."
   },
   "gh:BenWestgate": {
@@ -599,11 +599,6 @@
     "name": "bruce-104",
     "bio": "BIP contributor."
   },
-  "gh:guabanpi": {
-    "githubLogin": "guabanpi",
-    "name": "guabanpi",
-    "bio": "BIP contributor."
-  },
   "gh:KeysSoze": {
     "githubLogin": "KeysSoze",
     "name": "KeysSoze",
@@ -614,24 +609,19 @@
     "name": "notmike-5",
     "bio": "BIP contributor."
   },
-  "gh:Alessio903": {
-    "githubLogin": "Alessio903",
-    "name": "Alessio903",
-    "bio": "BIP contributor."
-  },
   "gh:polespinasa": {
     "githubLogin": "polespinasa",
     "name": "polespinasa",
     "bio": "BIP contributor."
   },
-  "gh:gcidiff": {
-    "githubLogin": "gcidiff",
-    "name": "gcidiff",
-    "bio": "BIP contributor."
-  },
   "gh:dmonakhov": {
     "githubLogin": "dmonakhov",
     "name": "dmonakhov",
+    "bio": "BIP contributor."
+  },
+  "gh:devdavidejesus": {
+    "githubLogin": "devdavidejesus",
+    "name": "devdavidejesus",
     "bio": "BIP contributor."
   },
   "gh:zhiran233": {
@@ -642,11 +632,6 @@
   "gh:kjm0013": {
     "githubLogin": "kjm0013",
     "name": "kjm0013",
-    "bio": "BIP contributor."
-  },
-  "gh:wijehyeon": {
-    "githubLogin": "wijehyeon",
-    "name": "wijehyeon",
     "bio": "BIP contributor."
   },
   "gh:fmtappendf": {
@@ -682,11 +667,6 @@
   "gh:coder-otracosa-app": {
     "githubLogin": "coder-otracosa-app",
     "name": "coder-otracosa-app",
-    "bio": "BIP contributor."
-  },
-  "gh:duncan0k": {
-    "githubLogin": "duncan0k",
-    "name": "duncan0k",
     "bio": "BIP contributor."
   },
   "gh:ElChefZ": {
@@ -809,6 +789,31 @@
     "name": "SatsAndSports",
     "bio": "BIP contributor."
   },
+  "gh:EslaM-X": {
+    "githubLogin": "EslaM-X",
+    "name": "EslaM-X",
+    "bio": "BIP contributor."
+  },
+  "gh:wijehyeon": {
+    "githubLogin": "wijehyeon",
+    "name": "wijehyeon",
+    "bio": "BIP contributor."
+  },
+  "gh:Alessio903": {
+    "githubLogin": "Alessio903",
+    "name": "Alessio903",
+    "bio": "BIP contributor."
+  },
+  "gh:gcidiff": {
+    "githubLogin": "gcidiff",
+    "name": "gcidiff",
+    "bio": "BIP contributor."
+  },
+  "gh:macgyver13": {
+    "githubLogin": "macgyver13",
+    "name": "macgyver13",
+    "bio": "BIP contributor."
+  },
   "gh:btcbooks": {
     "githubLogin": "btcbooks",
     "name": "btcbooks",
@@ -852,11 +857,6 @@
   "gh:shocknet-justin": {
     "githubLogin": "shocknet-justin",
     "name": "shocknet-justin",
-    "bio": "BIP contributor."
-  },
-  "gh:EslaM-X": {
-    "githubLogin": "EslaM-X",
-    "name": "EslaM-X",
     "bio": "BIP contributor."
   },
   "gh:EthanHeilman": {
