@@ -549,19 +549,34 @@
     "name": "Liam Gilligan",
     "bio": "BIP contributor."
   },
-  "gh:craigraw": {
-    "githubLogin": "craigraw",
-    "name": "craigraw",
-    "bio": "BIP contributor."
-  },
   "gh:BitcoinHODLiday": {
     "githubLogin": "BitcoinHODLiday",
     "name": "BitcoinHODLiday",
     "bio": "BIP contributor."
   },
+  "gh:polus-arcticus": {
+    "githubLogin": "polus-arcticus",
+    "name": "polus-arcticus",
+    "bio": "BIP contributor."
+  },
+  "gh:EslaM-X": {
+    "githubLogin": "EslaM-X",
+    "name": "EslaM-X",
+    "bio": "BIP contributor."
+  },
   "gh:KeysSoze": {
     "githubLogin": "KeysSoze",
     "name": "KeysSoze",
+    "bio": "BIP contributor."
+  },
+  "gh:JeremyRubin": {
+    "githubLogin": "JeremyRubin",
+    "name": "JeremyRubin",
+    "bio": "BIP contributor."
+  },
+  "gh:craigraw": {
+    "githubLogin": "craigraw",
+    "name": "craigraw",
     "bio": "BIP contributor."
   },
   "gh:fboiero": {
@@ -804,11 +819,6 @@
     "name": "7TYPX",
     "bio": "BIP contributor."
   },
-  "gh:EslaM-X": {
-    "githubLogin": "EslaM-X",
-    "name": "EslaM-X",
-    "bio": "BIP contributor."
-  },
   "gh:wijehyeon": {
     "githubLogin": "wijehyeon",
     "name": "wijehyeon",
@@ -892,11 +902,6 @@
   "gh:arshadshaheen": {
     "githubLogin": "arshadshaheen",
     "name": "arshadshaheen",
-    "bio": "BIP contributor."
-  },
-  "gh:JeremyRubin": {
-    "githubLogin": "JeremyRubin",
-    "name": "JeremyRubin",
     "bio": "BIP contributor."
   },
   "gh:asaffulks": {
