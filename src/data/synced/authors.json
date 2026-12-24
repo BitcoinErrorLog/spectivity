@@ -549,14 +549,24 @@
     "name": "Liam Gilligan",
     "bio": "BIP contributor."
   },
-  "gh:duncan0k": {
-    "githubLogin": "duncan0k",
-    "name": "duncan0k",
+  "gh:conduition": {
+    "githubLogin": "conduition",
+    "name": "conduition",
     "bio": "BIP contributor."
   },
-  "gh:pythcoiner": {
-    "githubLogin": "pythcoiner",
-    "name": "pythcoiner",
+  "gh:martrunny": {
+    "githubLogin": "martrunny",
+    "name": "martrunny",
+    "bio": "BIP contributor."
+  },
+  "gh:BitcoinHODLiday": {
+    "githubLogin": "BitcoinHODLiday",
+    "name": "BitcoinHODLiday",
+    "bio": "BIP contributor."
+  },
+  "gh:JeremyRubin": {
+    "githubLogin": "JeremyRubin",
+    "name": "JeremyRubin",
     "bio": "BIP contributor."
   },
   "gh:KeysSoze": {
@@ -569,29 +579,24 @@
     "name": "notmike-5",
     "bio": "BIP contributor."
   },
-  "gh:DanGould": {
-    "githubLogin": "DanGould",
-    "name": "DanGould",
-    "bio": "BIP contributor."
-  },
-  "gh:conduition": {
-    "githubLogin": "conduition",
-    "name": "conduition",
-    "bio": "BIP contributor."
-  },
-  "gh:BitcoinHODLiday": {
-    "githubLogin": "BitcoinHODLiday",
-    "name": "BitcoinHODLiday",
-    "bio": "BIP contributor."
-  },
   "gh:aaron-recompile": {
     "githubLogin": "aaron-recompile",
     "name": "aaron-recompile",
     "bio": "BIP contributor."
   },
-  "gh:JeremyRubin": {
-    "githubLogin": "JeremyRubin",
-    "name": "JeremyRubin",
+  "gh:DanGould": {
+    "githubLogin": "DanGould",
+    "name": "DanGould",
+    "bio": "BIP contributor."
+  },
+  "gh:duncan0k": {
+    "githubLogin": "duncan0k",
+    "name": "duncan0k",
+    "bio": "BIP contributor."
+  },
+  "gh:pythcoiner": {
+    "githubLogin": "pythcoiner",
+    "name": "pythcoiner",
     "bio": "BIP contributor."
   },
   "gh:EslaM-X": {
@@ -3747,11 +3752,6 @@
   "gh:ChrisMartl": {
     "githubLogin": "ChrisMartl",
     "name": "ChrisMartl",
-    "bio": "BIP reviewer."
-  },
-  "gh:RhettCreighton": {
-    "githubLogin": "RhettCreighton",
-    "name": "RhettCreighton",
     "bio": "BIP reviewer."
   }
 }
