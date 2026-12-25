@@ -549,19 +549,34 @@
     "name": "Liam Gilligan",
     "bio": "BIP contributor."
   },
+  "gh:BenWestgate": {
+    "githubLogin": "BenWestgate",
+    "name": "BenWestgate",
+    "bio": "BIP contributor."
+  },
   "gh:conduition": {
     "githubLogin": "conduition",
     "name": "conduition",
     "bio": "BIP contributor."
   },
-  "gh:martrunny": {
-    "githubLogin": "martrunny",
-    "name": "martrunny",
-    "bio": "BIP contributor."
-  },
   "gh:BitcoinHODLiday": {
     "githubLogin": "BitcoinHODLiday",
     "name": "BitcoinHODLiday",
+    "bio": "BIP contributor."
+  },
+  "gh:EslaM-X": {
+    "githubLogin": "EslaM-X",
+    "name": "EslaM-X",
+    "bio": "BIP contributor."
+  },
+  "gh:notmike-5": {
+    "githubLogin": "notmike-5",
+    "name": "notmike-5",
+    "bio": "BIP contributor."
+  },
+  "gh:martrunny": {
+    "githubLogin": "martrunny",
+    "name": "martrunny",
     "bio": "BIP contributor."
   },
   "gh:JeremyRubin": {
@@ -572,11 +587,6 @@
   "gh:KeysSoze": {
     "githubLogin": "KeysSoze",
     "name": "KeysSoze",
-    "bio": "BIP contributor."
-  },
-  "gh:notmike-5": {
-    "githubLogin": "notmike-5",
-    "name": "notmike-5",
     "bio": "BIP contributor."
   },
   "gh:aaron-recompile": {
@@ -597,11 +607,6 @@
   "gh:pythcoiner": {
     "githubLogin": "pythcoiner",
     "name": "pythcoiner",
-    "bio": "BIP contributor."
-  },
-  "gh:EslaM-X": {
-    "githubLogin": "EslaM-X",
-    "name": "EslaM-X",
     "bio": "BIP contributor."
   },
   "gh:craigraw": {
@@ -632,11 +637,6 @@
   "gh:nervana21": {
     "githubLogin": "nervana21",
     "name": "nervana21",
-    "bio": "BIP contributor."
-  },
-  "gh:BenWestgate": {
-    "githubLogin": "BenWestgate",
-    "name": "BenWestgate",
     "bio": "BIP contributor."
   },
   "gh:bruce-104": {
