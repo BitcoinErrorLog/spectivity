@@ -38,5 +38,13 @@
     "label": "nack",
     "createdAt": 1779345044000,
     "githubUser": "Sjors"
+  },
+  {
+    "id": "rev-pr1895-4270432365",
+    "specId": "pr-1895",
+    "reviewerPubky": "pk:gh-RhettCreighton",
+    "label": "nack",
+    "createdAt": 1776451011000,
+    "githubUser": "RhettCreighton"
   }
 ]

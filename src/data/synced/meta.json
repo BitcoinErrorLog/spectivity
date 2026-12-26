@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-25T13:30:10.722Z",
+  "syncedAt": "2026-12-26T12:47:49.799Z",
   "totalSpecs": 1995,
-  "totalReviews": 5,
-  "totalAuthors": 751,
+  "totalReviews": 6,
+  "totalAuthors": 752,
   "byNamespace": {
     "bip": {
       "merged": 1417,
