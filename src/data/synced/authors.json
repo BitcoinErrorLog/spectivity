@@ -549,24 +549,24 @@
     "name": "Liam Gilligan",
     "bio": "BIP contributor."
   },
-  "gh:craigraw": {
-    "githubLogin": "craigraw",
-    "name": "craigraw",
-    "bio": "BIP contributor."
-  },
   "gh:conduition": {
     "githubLogin": "conduition",
     "name": "conduition",
     "bio": "BIP contributor."
   },
-  "gh:BenWestgate": {
-    "githubLogin": "BenWestgate",
-    "name": "BenWestgate",
-    "bio": "BIP contributor."
-  },
   "gh:BitcoinHODLiday": {
     "githubLogin": "BitcoinHODLiday",
     "name": "BitcoinHODLiday",
+    "bio": "BIP contributor."
+  },
+  "gh:craigraw": {
+    "githubLogin": "craigraw",
+    "name": "craigraw",
+    "bio": "BIP contributor."
+  },
+  "gh:BenWestgate": {
+    "githubLogin": "BenWestgate",
+    "name": "BenWestgate",
     "bio": "BIP contributor."
   },
   "gh:EslaM-X": {
@@ -807,6 +807,11 @@
   "gh:SatsAndSports": {
     "githubLogin": "SatsAndSports",
     "name": "SatsAndSports",
+    "bio": "BIP contributor."
+  },
+  "gh:rexiliano89": {
+    "githubLogin": "rexiliano89",
+    "name": "rexiliano89",
     "bio": "BIP contributor."
   },
   "gh:guggero": {
