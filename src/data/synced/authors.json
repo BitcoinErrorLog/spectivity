@@ -549,14 +549,34 @@
     "name": "Liam Gilligan",
     "bio": "BIP contributor."
   },
+  "gh:BenWestgate": {
+    "githubLogin": "BenWestgate",
+    "name": "BenWestgate",
+    "bio": "BIP contributor."
+  },
+  "gh:notmike-5": {
+    "githubLogin": "notmike-5",
+    "name": "notmike-5",
+    "bio": "BIP contributor."
+  },
   "gh:KeysSoze": {
     "githubLogin": "KeysSoze",
     "name": "KeysSoze",
     "bio": "BIP contributor."
   },
+  "gh:DanGould": {
+    "githubLogin": "DanGould",
+    "name": "DanGould",
+    "bio": "BIP contributor."
+  },
   "gh:conduition": {
     "githubLogin": "conduition",
     "name": "conduition",
+    "bio": "BIP contributor."
+  },
+  "gh:fboiero": {
+    "githubLogin": "fboiero",
+    "name": "fboiero",
     "bio": "BIP contributor."
   },
   "gh:carrychair": {
@@ -574,29 +594,19 @@
     "name": "craigraw",
     "bio": "BIP contributor."
   },
-  "gh:BitcoinHODLiday": {
-    "githubLogin": "BitcoinHODLiday",
-    "name": "BitcoinHODLiday",
-    "bio": "BIP contributor."
-  },
-  "gh:BenWestgate": {
-    "githubLogin": "BenWestgate",
-    "name": "BenWestgate",
-    "bio": "BIP contributor."
-  },
   "gh:EslaM-X": {
     "githubLogin": "EslaM-X",
     "name": "EslaM-X",
     "bio": "BIP contributor."
   },
-  "gh:notmike-5": {
-    "githubLogin": "notmike-5",
-    "name": "notmike-5",
-    "bio": "BIP contributor."
-  },
   "gh:martrunny": {
     "githubLogin": "martrunny",
     "name": "martrunny",
+    "bio": "BIP contributor."
+  },
+  "gh:BitcoinHODLiday": {
+    "githubLogin": "BitcoinHODLiday",
+    "name": "BitcoinHODLiday",
     "bio": "BIP contributor."
   },
   "gh:JeremyRubin": {
@@ -609,11 +619,6 @@
     "name": "aaron-recompile",
     "bio": "BIP contributor."
   },
-  "gh:DanGould": {
-    "githubLogin": "DanGould",
-    "name": "DanGould",
-    "bio": "BIP contributor."
-  },
   "gh:duncan0k": {
     "githubLogin": "duncan0k",
     "name": "duncan0k",
@@ -622,11 +627,6 @@
   "gh:pythcoiner": {
     "githubLogin": "pythcoiner",
     "name": "pythcoiner",
-    "bio": "BIP contributor."
-  },
-  "gh:fboiero": {
-    "githubLogin": "fboiero",
-    "name": "fboiero",
     "bio": "BIP contributor."
   },
   "gh:josuetrindade": {
@@ -3762,11 +3762,6 @@
   "gh:ChrisMartl": {
     "githubLogin": "ChrisMartl",
     "name": "ChrisMartl",
-    "bio": "BIP reviewer."
-  },
-  "gh:RhettCreighton": {
-    "githubLogin": "RhettCreighton",
-    "name": "RhettCreighton",
     "bio": "BIP reviewer."
   }
 }
