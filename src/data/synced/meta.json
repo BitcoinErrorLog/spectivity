@@ -1,14 +1,14 @@
 {
-  "syncedAt": "2026-12-30T13:59:05.261Z",
-  "totalSpecs": 1997,
-  "totalReviews": 5,
-  "totalAuthors": 753,
+  "syncedAt": "2026-12-31T14:14:33.124Z",
+  "totalSpecs": 220,
+  "totalReviews": 0,
+  "totalAuthors": 0,
   "byNamespace": {
     "bip": {
-      "merged": 1419,
-      "open": 73,
-      "closed": 447,
-      "rejected": 58
+      "merged": 220,
+      "open": 0,
+      "closed": 0,
+      "rejected": 0
     }
   }
 }
